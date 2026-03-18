@@ -1,0 +1,1 @@
+﻿const fs = require("fs"); const text = fs.readFileSync("c:/Users/Administrator/Downloads/fute2/js/index-payout.js", "utf8"); const m = text.match(/.{0,200}watch\("method"\)\s*===\s*"credit".{0,800}/); if(m) console.log(m[0]);

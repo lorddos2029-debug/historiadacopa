@@ -1,0 +1,1 @@
+﻿const fs = require("fs"); const text = fs.readFileSync("c:/Users/Administrator/Downloads/fute2/js/index-payout.js", "utf8"); const m = text.match(/ee\.watch\("method"\)===.*?(?=n\.jsxs\("div",\{className:"space-y-4)/); if(m) console.log(m[0]);
